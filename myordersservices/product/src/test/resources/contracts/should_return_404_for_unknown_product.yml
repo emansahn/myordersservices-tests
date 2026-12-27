@@ -1,0 +1,7 @@
+description: order-service demande un produit inconnu
+name: should_return_404_for_unknown_product
+request:
+  method: GET
+  url: /api/v1/products/999
+response:
+  status: 404

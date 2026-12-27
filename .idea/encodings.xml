@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/myordersservices/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/api-gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/customer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/customer/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/discovery-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/discovery-server/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/e2e-tests/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/e2e-tests/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/order/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/order/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/product/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/product/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/myordersservices/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

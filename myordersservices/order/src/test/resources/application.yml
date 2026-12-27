@@ -1,0 +1,25 @@
+# Configuration de test : base H2 en mémoire, sans PostgreSQL ni Eureka
+spring:
+  application:
+    name: order-service
+  cloud:
+    discovery:
+      client:
+        simple:
+          instances:
+            # Ports des stubs démarrés par ServiceContractsTest
+            product-service:
+              - uri: http://localhost:18081
+            customer-service:
+              - uri: http://localhost:18082
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+eureka:
+  client:
+    enabled: false
+
+stubrunner:
+  cloud:
+    enabled: false

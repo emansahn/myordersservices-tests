@@ -1,0 +1,14 @@
+description: order-service lit un client existant
+name: should_return_customer
+request:
+  method: GET
+  url: /api/v1/customers/1
+response:
+  status: 200
+  headers:
+    Content-Type: application/json
+  body:
+    id: 1
+    firstName: "Sara"
+    lastName: "Alami"
+    email: "sara@example.com"

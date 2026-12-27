@@ -1,0 +1,11 @@
+# Configuration de test : base H2 en mémoire, sans PostgreSQL ni Eureka
+spring:
+  application:
+    name: product-service
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+eureka:
+  client:
+    enabled: false

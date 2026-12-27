@@ -1,0 +1,13 @@
+description: order-service lit un produit existant
+name: should_return_product
+request:
+  method: GET
+  url: /api/v1/products/1
+response:
+  status: 200
+  headers:
+    Content-Type: application/json
+  body:
+    id: 1
+    name: "Clavier"
+    description: "Clavier AZERTY"

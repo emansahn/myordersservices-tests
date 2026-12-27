@@ -1,0 +1,7 @@
+description: order-service demande un client inconnu
+name: should_return_404_for_unknown_customer
+request:
+  method: GET
+  url: /api/v1/customers/999
+response:
+  status: 404
